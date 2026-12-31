@@ -216,6 +216,52 @@ image-to-video for the camera moves.
 
 ---
 
+## Rendered assets
+
+A partial render lives in `assets/the-deadline-pure/`. It is not the finished piece — one keyframe
+of seventeen, and the voice track.
+
+**`narration.mp3`** — 30.04s, the complete `[NARR]` track. ElevenLabs `eleven_v4`, voice *Theo —
+British Documentary Narrator* (`AElJWPozA0yQRFqsLcYl`), chosen for the calm, curious, mid-pace
+register section 5 asks for. One continuous read; cut at these points to place each line at its
+timecode in the edit.
+
+| Line | In | Out | Places at |
+|---|---|---|---|
+| "Somewhere in this galaxy…" | 0.24 | 6.12 | 0:06 |
+| "It isn't finished…" | 6.56 | 11.08 | 0:16 |
+| "Their friends have opinions…" | 11.50 | 14.84 | 0:26 |
+| "A deadline can move a date…" | 15.12 | 18.96 | 0:36 |
+| "So they press…" | 19.04 | 25.04 | 0:47 |
+| "A failed star still glows…" | 25.12 | 30.08 | 1:09 |
+
+Inline direction tags (`[calm, measured]`, `[softer]`) were written into the prompt and were **not**
+voiced — confirmed by level analysis, not by assumption: the tag region runs 0.24s at −33.7 dB
+against −24.5 dB for known speech, where eight spoken words would need roughly 2.5s. Worth checking
+on any re-render; this model can read them aloud.
+
+**`shot-01-establish.png`** — 720×1280, `gpt-image-2` at 9:16, generated against a locked character
+sheet so the leads match the spec above. Plate only: no lettering, by design. All eight text-bearing
+shots are meant to take their labels as vectors in post rather than as generated type.
+
+### What a full render costs
+
+Measured on a free ElevenLabs workspace (10,000 credits/month), not estimated from documentation:
+
+| Operation | Credits |
+|---|---|
+| Speech, ~90-word narrator track | 613 |
+| Image, 9:16, no reference | 185 |
+| Image, 9:16, with a reference wired in | 420 |
+| Image via `gemini-3-pro-image` | 1,827 |
+| Video, any model | unavailable — needs a paid plan |
+
+A complete 17-shot animatic is about **4,370** credits: six shots carry the leads and need the
+reference surcharge, ten are pure graphics and do not, and shot 17 is a reuse of shot 1. Video is
+gated by plan rather than by credits, so no amount of free allowance reaches it.
+
+---
+
 ## Brand safety
 
 The flat-vector cosmic explainer style is fair game; the studio's assets are not. Don't clone the
