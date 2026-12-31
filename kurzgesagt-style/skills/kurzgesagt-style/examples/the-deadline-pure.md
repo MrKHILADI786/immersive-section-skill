@@ -197,8 +197,8 @@ Flat vector cosmic infographic illustration, minimal science-explainer style.
 Deep navy space background (#0D1B3E) with soft radial gradient glow.
 Simple rounded bone-white creature characters (#F7F3E9) with two dot eyes,
 no mouths, no arms, limited to three shapes each, lit only by nearby glow.
-Saturated flat colour blocking — teal #2EC4B6, coral red #F2545B, amber
-#FF9F45, highlight #FFD166. Thin off-white line accents, small all-caps
+Saturated flat colour blocking on the environment only — teal #2EC4B6,
+coral red #F2545B, amber #FF9F45, highlight #FFD166. Thin off-white line accents, small all-caps
 infographic labels. Subtle film grain. No gradients on characters, no
 outlines, no 3D shading, no realistic faces, no text in the art.
 SCENE: [shot description from the table]

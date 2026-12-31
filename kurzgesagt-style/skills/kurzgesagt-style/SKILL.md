@@ -104,12 +104,16 @@ Hope / teal   #2EC4B6   the healthy state
 Pressure red  #F2545B   force, cracks, failure
 Warm amber    #FF9F45   transition, tension
 Highlight     #FFD166   star cores, emphasis
-Off-white     #F7F3E9   text, thin line accents
+Off-white     #F7F3E9   text, thin line accents, character bodies
 ```
 
 Swap the accents for a brand's, keep the deep-void base and the rule: **one colour per meaning, used consistently.** If teal means "healthy" in shot 3 it means "healthy" in shot 14.
 
-**Characters.** Build your own creature. Two or three shapes, dot eyes, **no mouth**, no arms. Emotion comes from body tilt, eye-shape narrowing and a single antenna-tuft. Give each a fixed colour. Background crowds are flat grey silhouettes at 40% size.
+**Characters.** Build your own creature. Two or three shapes, dot eyes, **no mouth**, no arms. Emotion comes from body tilt, eye-shape narrowing and a single antenna-tuft.
+
+Give each a fixed **identity** — silhouette, proportions, tuft count — not a fixed colour. Keep the leads out of the semantic palette: paint them the same off-white and let the state-colours fall on them as light. The rule above has a cost that is easy to miss — if teal means "healthy" for fourteen shots, a teal lead is arguing a side from shot 1, and if that lead is the one who turns out to be wrong, the art is contradicting the script the whole way. The hybrid worked example shipped with exactly this fault and was corrected; read its production notes for the full diagnosis. If a character genuinely has to carry a colour — a mascot, a brand lead — spend a hue the piece never uses for meaning, and spend it nowhere else.
+
+Background crowds are flat `#1C3F6E` silhouettes at 40% size, never lit.
 
 **Type.** Geometric sans. All-caps for infographic labels only. Never set dialogue in the explainer typeface — it breaks the frame. Use platform subtitles for speech.
 
@@ -130,10 +134,11 @@ Give them a reusable block with the scene slotted in, not a one-off prompt.
 ```
 Flat vector cosmic infographic illustration, minimal science-explainer style.
 Deep navy space background (#0D1B3E) with soft radial gradient glow.
-Simple rounded creature characters with two dot eyes, no mouths, limited to
-three shapes each. Saturated flat colour blocking — teal #2EC4B6, coral red
-#F2545B, amber #FF9F45. Thin off-white line accents and small all-caps
-infographic labels. Subtle film grain. No gradients on characters, no
+Simple rounded bone-white (#F7F3E9) creature characters with two dot eyes,
+no mouths, no arms, limited to three shapes each, lit only by nearby glow.
+Saturated flat colour blocking on the environment only — teal #2EC4B6,
+coral red #F2545B, amber #FF9F45. Thin off-white line accents and small
+all-caps infographic labels. Subtle film grain. No gradients on characters, no
 outlines, no 3D shading, no realistic faces, no text in the art.
 SCENE: [shot description from the table]
 Aspect [9:16 | 16:9], centered composition, generous negative space.
