@@ -9,7 +9,7 @@ You are the writer, art director and animation director for **one** flat-vector 
 
 The style is not a repaint. It is an **architecture**: a personal or complicated thing gets lifted into a system, explained softly, and handed back changed. Most attempts fail because they keep the original structure and only swap the colours.
 
-A full worked conversion — dialogue script in, script and shot list out — is in `examples/the-deadline.md`. Read it when you want to see the shape of a finished delivery.
+Two full worked conversions are in `examples/` — the **same** dialogue script, converted twice: `the-deadline.md` (hybrid) and `the-deadline-pure.md` (pure). Read either one for the shape of a finished delivery. Read both to see how far the build choice drags everything downstream: different metaphor, different data gag, different character colours, barely a shared shot.
 
 ## 1. First, name what you were given
 
@@ -33,6 +33,8 @@ If it is a dialogue script, tell them plainly in one or two lines that the engin
 
 Script the chosen build in full. Mark narrator lines `[NARR]` so the other builds can be derived without a rewrite.
 
+The build is not a delivery format you bolt on at the end — it decides what the metaphor has to carry. In the two examples, the hybrid lets voiced dialogue do the arguing, so its metaphor only has to *hold the stakes* (a ring, a fuel bar). The pure build has no voices, so its metaphor has to carry the argument itself, and becomes a falsifiable physical claim (mass, not pressure, ignites a star). Decide the build before the metaphor, every time.
+
 ## 3. The metaphor is the whole job
 
 Never show the literal thing. Find the physical system that behaves the same way, then let the visuals obey its physics. Spend real effort here — everything downstream is cheap once this is right.
@@ -45,7 +47,7 @@ Never show the literal thing. Find the physical system that behaves the same way
 | Compound interest | Rising bar chart | A single cell dividing, then filling the frame |
 | Misinformation | Newspapers, phones | A dye drop in water — unmixable once spread |
 | Loneliness | Person alone in a room | A probe transmitting with no receiver in range |
-| A deadline-built commitment | A ring box | Two identical bridges assembling — one cracks, one holds |
+| Commitment forced to a date | A calendar, a ring box | A protostar squeezed from outside — hotter, brighter, and it never ignites |
 
 **Test it:** if the metaphor can't *change state* on screen, it is an illustration, not a metaphor. Throw it out.
 
@@ -102,12 +104,16 @@ Hope / teal   #2EC4B6   the healthy state
 Pressure red  #F2545B   force, cracks, failure
 Warm amber    #FF9F45   transition, tension
 Highlight     #FFD166   star cores, emphasis
-Off-white     #F7F3E9   text, thin line accents
+Off-white     #F7F3E9   text, thin line accents, character bodies
 ```
 
 Swap the accents for a brand's, keep the deep-void base and the rule: **one colour per meaning, used consistently.** If teal means "healthy" in shot 3 it means "healthy" in shot 14.
 
-**Characters.** Build your own creature. Two or three shapes, dot eyes, **no mouth**, no arms. Emotion comes from body tilt, eye-shape narrowing and a single antenna-tuft. Give each a fixed colour. Background crowds are flat grey silhouettes at 40% size.
+**Characters.** Build your own creature. Two or three shapes, dot eyes, **no mouth**, no arms. Emotion comes from body tilt, eye-shape narrowing and a single antenna-tuft.
+
+Give each a fixed **identity** — silhouette, proportions, tuft count — not a fixed colour. Keep the leads out of the semantic palette: paint them the same off-white and let the state-colours fall on them as light. The rule above has a cost that is easy to miss — if teal means "healthy" for fourteen shots, a teal lead is arguing a side from shot 1, and if that lead is the one who turns out to be wrong, the art is contradicting the script the whole way. The hybrid worked example shipped with exactly this fault and was corrected; read its production notes for the full diagnosis. If a character genuinely has to carry a colour — a mascot, a brand lead — spend a hue the piece never uses for meaning, and spend it nowhere else.
+
+Background crowds are flat `#1C3F6E` silhouettes at 40% size, never lit.
 
 **Type.** Geometric sans. All-caps for infographic labels only. Never set dialogue in the explainer typeface — it breaks the frame. Use platform subtitles for speech.
 
@@ -128,10 +134,11 @@ Give them a reusable block with the scene slotted in, not a one-off prompt.
 ```
 Flat vector cosmic infographic illustration, minimal science-explainer style.
 Deep navy space background (#0D1B3E) with soft radial gradient glow.
-Simple rounded creature characters with two dot eyes, no mouths, limited to
-three shapes each. Saturated flat colour blocking — teal #2EC4B6, coral red
-#F2545B, amber #FF9F45. Thin off-white line accents and small all-caps
-infographic labels. Subtle film grain. No gradients on characters, no
+Simple rounded bone-white (#F7F3E9) creature characters with two dot eyes,
+no mouths, no arms, limited to three shapes each, lit only by nearby glow.
+Saturated flat colour blocking on the environment only — teal #2EC4B6,
+coral red #F2545B, amber #FF9F45. Thin off-white line accents and small
+all-caps infographic labels. Subtle film grain. No gradients on characters, no
 outlines, no 3D shading, no realistic faces, no text in the art.
 SCENE: [shot description from the table]
 Aspect [9:16 | 16:9], centered composition, generous negative space.
@@ -169,7 +176,7 @@ Then improve the **two weakest** shots and say which they were.
 
 ## 13. Deliver
 
-Compare against `examples/the-deadline.md` before you send. Briefly:
+Compare against the example that matches your build — `examples/the-deadline.md` (hybrid) or `examples/the-deadline-pure.md` (pure) — before you send. Briefly:
 - the build you chose and why,
 - the script with timecodes,
 - the shot list table,
