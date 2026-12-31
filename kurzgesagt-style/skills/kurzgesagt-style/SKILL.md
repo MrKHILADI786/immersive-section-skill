@@ -47,7 +47,6 @@ Never show the literal thing. Find the physical system that behaves the same way
 | Compound interest | Rising bar chart | A single cell dividing, then filling the frame |
 | Misinformation | Newspapers, phones | A dye drop in water — unmixable once spread |
 | Loneliness | Person alone in a room | A probe transmitting with no receiver in range |
-| A deadline-built commitment | A ring box | Two identical bridges assembling — one cracks, one holds |
 | Commitment forced to a date | A calendar, a ring box | A protostar squeezed from outside — hotter, brighter, and it never ignites |
 
 **Test it:** if the metaphor can't *change state* on screen, it is an illustration, not a metaphor. Throw it out.
