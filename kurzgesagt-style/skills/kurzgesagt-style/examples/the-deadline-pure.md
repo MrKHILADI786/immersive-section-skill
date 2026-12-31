@@ -159,11 +159,13 @@ healthy anywhere in the piece.
 
 **Characters — a change from the hybrid build.** In the hybrid, Emma is teal and Noah amber. That
 breaks the colour grammar the moment teal has to mean "healthy" on the gauge. Here both creatures
-are the **same** bone-white `#F7F3E9`, two shapes each, dot eyes, no mouth, no arms, and are told
+are the **same** bone-white `#F7F3E9`, two stub legs, dot eyes, no mouth, no arms, and are told
 apart by silhouette and tuft count only:
 
 - **Emma** — tall teardrop body, forward lean, **two** antenna strands.
 - **Noah** — rounder body, wide base, **one** antenna strand.
+
+Identical to the spec in `the-deadline.md`, deliberately: one character sheet serves both builds.
 
 All emotional colour is light *falling on* them from the cloud. Their neutrality is what lets the
 narrator stay neutral. Crowd = flat `#1C3F6E` silhouettes at 40% scale, never lit.

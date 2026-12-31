@@ -97,8 +97,20 @@ counter reset.
 
 ## Production notes
 
-**Characters:** Emma = teal teardrop body, Noah = amber. Two stub legs, dot eyes, no mouth, one
-antenna-tuft each. Swarm = flat grey silhouettes at 40% size.
+**Characters:** both creatures are the **same** bone-white `#F7F3E9`, two stub legs, dot eyes, no
+mouth, no arms. They are told apart by silhouette and antenna count only — **Emma** a tall teardrop
+with a forward lean and **two** antenna strands, **Noah** rounder with a wide base and **one**.
+Swarm = flat `#1C3F6E` silhouettes at 40% size, never lit.
+
+Do not colour the leads teal and amber. In this piece teal means "healthy" — the intact ring at
+0:00, the `BUILT WHEN READY` bridge at 0:58 — and amber means compression heat. A teal Emma is
+therefore painted in the colour of the bridge that holds, which is Noah's position, while she spends
+the whole piece arguing against it. The colour grammar would be making his case for him from shot 1,
+and contradicting her at the same time.
+
+Keep the meaning-colours on the system and let the leads take their colour from whatever light is
+falling on them: teal ring at 0:00, amber at 0:07, coral under the star from 0:40. Same sheet as
+`the-deadline-pure.md` — generate one character sheet and reference it from both builds.
 
 **Audio:** patient arpeggiated synth, one chord per beat. Sub-drop at 0:31 on ignition. **Full
 silence at 0:58** on the crack reveal. Drone swell at 1:08, then dead air into the loop.
