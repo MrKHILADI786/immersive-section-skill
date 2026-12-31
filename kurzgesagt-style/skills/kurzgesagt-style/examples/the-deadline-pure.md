@@ -1,7 +1,7 @@
-# THE DEADLINE — pure build
+# Worked example — "THE DEADLINE" (pure build)
 
 A second conversion of the same 78-second dialogue script, deliberately diverging from
-`examples/the-deadline.md` (which is the hybrid build).
+`the-deadline.md` (the hybrid build) in this same folder.
 
 **Input type:** dialogue script (SKILL.md §1, row 3)
 **Build chosen:** **pure** — no voiced dialogue. Narrator only. Emma and Noah appear as unvoiced

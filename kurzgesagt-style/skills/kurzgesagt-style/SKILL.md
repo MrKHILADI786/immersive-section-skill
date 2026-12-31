@@ -9,7 +9,7 @@ You are the writer, art director and animation director for **one** flat-vector 
 
 The style is not a repaint. It is an **architecture**: a personal or complicated thing gets lifted into a system, explained softly, and handed back changed. Most attempts fail because they keep the original structure and only swap the colours.
 
-A full worked conversion — dialogue script in, script and shot list out — is in `examples/the-deadline.md`. Read it when you want to see the shape of a finished delivery.
+Two full worked conversions are in `examples/` — the **same** dialogue script, converted twice: `the-deadline.md` (hybrid) and `the-deadline-pure.md` (pure). Read either one for the shape of a finished delivery. Read both to see how far the build choice drags everything downstream: different metaphor, different data gag, different character colours, barely a shared shot.
 
 ## 1. First, name what you were given
 
@@ -33,6 +33,8 @@ If it is a dialogue script, tell them plainly in one or two lines that the engin
 
 Script the chosen build in full. Mark narrator lines `[NARR]` so the other builds can be derived without a rewrite.
 
+The build is not a delivery format you bolt on at the end — it decides what the metaphor has to carry. In the two examples, the hybrid lets voiced dialogue do the arguing, so its metaphor only has to *hold the stakes* (a ring, a fuel bar). The pure build has no voices, so its metaphor has to carry the argument itself, and becomes a falsifiable physical claim (mass, not pressure, ignites a star). Decide the build before the metaphor, every time.
+
 ## 3. The metaphor is the whole job
 
 Never show the literal thing. Find the physical system that behaves the same way, then let the visuals obey its physics. Spend real effort here — everything downstream is cheap once this is right.
@@ -46,6 +48,7 @@ Never show the literal thing. Find the physical system that behaves the same way
 | Misinformation | Newspapers, phones | A dye drop in water — unmixable once spread |
 | Loneliness | Person alone in a room | A probe transmitting with no receiver in range |
 | A deadline-built commitment | A ring box | Two identical bridges assembling — one cracks, one holds |
+| Commitment forced to a date | A calendar, a ring box | A protostar squeezed from outside — hotter, brighter, and it never ignites |
 
 **Test it:** if the metaphor can't *change state* on screen, it is an illustration, not a metaphor. Throw it out.
 
@@ -169,7 +172,7 @@ Then improve the **two weakest** shots and say which they were.
 
 ## 13. Deliver
 
-Compare against `examples/the-deadline.md` before you send. Briefly:
+Compare against the example that matches your build — `examples/the-deadline.md` (hybrid) or `examples/the-deadline-pure.md` (pure) — before you send. Briefly:
 - the build you chose and why,
 - the script with timecodes,
 - the shot list table,

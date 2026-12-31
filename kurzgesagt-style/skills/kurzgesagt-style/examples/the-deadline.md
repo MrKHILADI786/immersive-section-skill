@@ -1,4 +1,4 @@
-# Worked example — "THE DEADLINE"
+# Worked example — "THE DEADLINE" (hybrid build)
 
 A dialogue drama converted to a **hybrid build**. Use this as a reference for what a finished
 delivery looks like: input was a 75-second relationship-conflict script with four beats and a loop.

@@ -35,7 +35,8 @@ kurzgesagt-style/
   .claude-plugin/plugin.json
   skills/kurzgesagt-style/
     SKILL.md
-    examples/the-deadline.md        a full worked conversion
+    examples/the-deadline.md        one dialogue script, hybrid build
+    examples/the-deadline-pure.md   the same script, pure build
 immersive-section/
   .claude-plugin/plugin.json
   LICENSE.txt
