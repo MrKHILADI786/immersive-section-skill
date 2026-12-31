@@ -1,0 +1,10 @@
+{
+  "name": "immersive-section",
+  "description": "Build one immersive, scroll-driven 3D website section from a rough idea and a reference image. Use for a hero, product showcase, portfolio or landing page that should feel award-level.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Oversight Supply",
+    "url": "https://supply.madebyoversight.com"
+  },
+  "homepage": "https://github.com/DanteboIz420/immersive-section-skill"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "akash-creative-skills",
+  "owner": {
+    "name": "Akash Maurya",
+    "url": "https://github.com/MrKHILADI786"
+  },
+  "metadata": {
+    "description": "Creative direction and animation skills for Claude Code: immersive scroll-driven web sections and Kurzgesagt-style explainer video production."
+  },
+  "plugins": [
+    {
+      "name": "kurzgesagt-style",
+      "description": "Turn a topic, essay or dialogue script into a Kurzgesagt-style flat-vector explainer — cosmic metaphor, calm narrator, infographic reveals, full shot list and AI generation prompts.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Akash Maurya",
+        "url": "https://github.com/MrKHILADI786"
+      },
+      "source": "./kurzgesagt-style",
+      "category": "creative",
+      "keywords": ["animation", "explainer", "video", "storyboard", "scriptwriting", "flat-vector"],
+      "homepage": "https://github.com/MrKHILADI786/immersive-section-skill"
+    },
+    {
+      "name": "immersive-section",
+      "description": "Build one immersive, scroll-driven 3D website section from a rough idea and a reference image. Use for a hero, product showcase, portfolio or landing page that should feel award-level.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Oversight Supply",
+        "url": "https://supply.madebyoversight.com"
+      },
+      "source": "./immersive-section",
+      "category": "creative",
+      "keywords": ["webgl", "three.js", "scroll", "animation", "landing-page"],
+      "homepage": "https://github.com/DanteboIz420/immersive-section-skill"
+    }
+  ]
+}
